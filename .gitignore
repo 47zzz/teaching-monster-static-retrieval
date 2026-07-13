@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+corpus/cache/
+.DS_Store
+# regenerated on run; the committed reference lives in results/
+/初賽_檢索結果.md
+/初賽_檢索結果.jsonl
+/檢索結果_*.md
+/檢索結果_*.jsonl

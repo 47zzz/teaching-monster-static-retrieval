@@ -1,0 +1,1026 @@
+[
+ {
+  "id": 9,
+  "subject": "Physics",
+  "topic": "Core Concept: Energy Conservation in a Closed System",
+  "same": true,
+  "with_persona": {
+   "title": "Conservation of energy | Wikipedia audio article",
+   "url": "https://www.youtube.com/watch?v=eS4ILSrJoss",
+   "channel": "wikipedia tts",
+   "duration_s": 1639,
+   "relevance": 0.527,
+   "low_confidence": false,
+   "score": 0.1081,
+   "subscores": {
+    "reranker_logit": 0.108,
+    "dense": 0.767,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Conservation of energy | Wikipedia audio article",
+   "url": "https://www.youtube.com/watch?v=eS4ILSrJoss",
+   "duration_s": 1639,
+   "relevance": 0.527,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.108,
+    "dense": 0.767,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 10,
+  "subject": "Physics",
+  "topic": "Core Concept: Energy Conservation in a Closed System",
+  "same": false,
+  "with_persona": {
+   "title": "How to Solve a Conservation of Linear Momentum Problem - Simple Example",
+   "url": "https://www.youtube.com/watch?v=QJtyCp7dbdo",
+   "channel": "Jesse Mason",
+   "duration_s": 308,
+   "relevance": 0.535,
+   "low_confidence": false,
+   "score": -0.2195,
+   "subscores": {
+    "reranker_logit": 0.139,
+    "dense": 0.705,
+    "duration": 0.821
+   }
+  },
+  "no_persona": {
+   "title": "Conservation of Energy Animation - Physics",
+   "url": "https://www.youtube.com/watch?v=rYpVikbWk4U",
+   "duration_s": 116,
+   "relevance": 0.589,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.358,
+    "dense": 0.75,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 11,
+  "subject": "Physics",
+  "topic": "Dimensional Analysis and Fermi Estimation in Physical Systems",
+  "same": true,
+  "with_persona": {
+   "title": "1st application of Dimensional analysis | Units and Measurements | Grade 11 | Physics | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=c2KhOBz3y7s",
+   "channel": "Khan Academy India - English",
+   "duration_s": 704,
+   "relevance": 0.345,
+   "low_confidence": true,
+   "score": -0.6391,
+   "subscores": {
+    "reranker_logit": -0.639,
+    "dense": 0.758,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "1st application of Dimensional analysis | Units and Measurements | Grade 11 | Physics | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=c2KhOBz3y7s",
+   "duration_s": 704,
+   "relevance": 0.345,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -0.639,
+    "dense": 0.758,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 12,
+  "subject": "Physics",
+  "topic": "Dimensional Analysis and Fermi Estimation in Physical Systems",
+  "same": false,
+  "with_persona": {
+   "title": "Dimensional Analysis",
+   "url": "https://www.youtube.com/watch?v=oM_R2MiEumg",
+   "channel": "NCERT OFFICIAL",
+   "duration_s": 1718,
+   "relevance": 0.333,
+   "low_confidence": true,
+   "score": -0.6925,
+   "subscores": {
+    "reranker_logit": -0.693,
+    "dense": 0.698,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Dimensional Analysis - in physics",
+   "url": "https://www.youtube.com/watch?v=c_ZUnEUlTbM",
+   "duration_s": 390,
+   "relevance": 0.349,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -0.621,
+    "dense": 0.703,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 13,
+  "subject": "Physics",
+  "topic": "Photoelectric Effect",
+  "same": true,
+  "with_persona": {
+   "title": "Photoelectric effect and wave theory of light | Grade 12 | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=suQ_pKdH80s",
+   "channel": "Khan Academy India - English",
+   "duration_s": 386,
+   "relevance": 0.605,
+   "low_confidence": false,
+   "score": 0.2304,
+   "subscores": {
+    "reranker_logit": 0.426,
+    "dense": 0.899,
+    "duration": 0.902
+   }
+  },
+  "no_persona": {
+   "title": "Photoelectric effect and wave theory of light | Grade 12 | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=suQ_pKdH80s",
+   "duration_s": 386,
+   "relevance": 0.605,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.426,
+    "dense": 0.899,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 14,
+  "subject": "Physics",
+  "topic": "Photoelectric Effect",
+  "same": true,
+  "with_persona": {
+   "title": "Photoelectric effect and wave theory of light | Grade 12 | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=suQ_pKdH80s",
+   "channel": "Khan Academy India - English",
+   "duration_s": 386,
+   "relevance": 0.647,
+   "low_confidence": false,
+   "score": 0.2507,
+   "subscores": {
+    "reranker_logit": 0.607,
+    "dense": 0.899,
+    "duration": 0.822
+   }
+  },
+  "no_persona": {
+   "title": "Photoelectric effect and wave theory of light | Grade 12 | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=suQ_pKdH80s",
+   "duration_s": 386,
+   "relevance": 0.647,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.607,
+    "dense": 0.899,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 15,
+  "subject": "Physics",
+  "topic": "Centripetal Force",
+  "same": true,
+  "with_persona": {
+   "title": "Is centripetal force a new type of force? | Laws of motion | Physics | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=XkrUpkHvt4w",
+   "channel": "Khan Academy India - English",
+   "duration_s": 223,
+   "relevance": 0.796,
+   "low_confidence": false,
+   "score": 0.7337,
+   "subscores": {
+    "reranker_logit": 1.362,
+    "dense": 0.796,
+    "duration": 0.686
+   }
+  },
+  "no_persona": {
+   "title": "Is centripetal force a new type of force? | Laws of motion | Physics | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=XkrUpkHvt4w",
+   "duration_s": 223,
+   "relevance": 0.796,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 1.362,
+    "dense": 0.796,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 16,
+  "subject": "Physics",
+  "topic": "Centripetal Force",
+  "same": true,
+  "with_persona": {
+   "title": "Centripetal Force Equation",
+   "url": "https://www.youtube.com/watch?v=JH5ZpjjYFAM",
+   "channel": "Jennifer Cash",
+   "duration_s": 157,
+   "relevance": 0.556,
+   "low_confidence": false,
+   "score": -0.5574,
+   "subscores": {
+    "reranker_logit": 0.225,
+    "dense": 0.789,
+    "duration": 0.609
+   }
+  },
+  "no_persona": {
+   "title": "Centripetal Force Equation",
+   "url": "https://www.youtube.com/watch?v=JH5ZpjjYFAM",
+   "duration_s": 157,
+   "relevance": 0.556,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.225,
+    "dense": 0.789,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 25,
+  "subject": "Biology",
+  "topic": "Plant Anatomy",
+  "same": true,
+  "with_persona": {
+   "title": "Plant Parts and Functions",
+   "url": "https://www.youtube.com/watch?v=uaZjDUiANcs",
+   "channel": "Michelle Carlson",
+   "duration_s": 992,
+   "relevance": 0.278,
+   "low_confidence": true,
+   "score": -0.9538,
+   "subscores": {
+    "reranker_logit": -0.954,
+    "dense": 0.825,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Plant Parts and Functions",
+   "url": "https://www.youtube.com/watch?v=uaZjDUiANcs",
+   "duration_s": 992,
+   "relevance": 0.278,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -0.954,
+    "dense": 0.825,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 26,
+  "subject": "Biology",
+  "topic": "Plant Anatomy",
+  "same": true,
+  "with_persona": {
+   "title": "Plant Parts and Functions",
+   "url": "https://www.youtube.com/watch?v=uaZjDUiANcs",
+   "channel": "Michelle Carlson",
+   "duration_s": 992,
+   "relevance": 0.544,
+   "low_confidence": false,
+   "score": 0.1765,
+   "subscores": {
+    "reranker_logit": 0.176,
+    "dense": 0.785,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Plant Parts and Functions",
+   "url": "https://www.youtube.com/watch?v=uaZjDUiANcs",
+   "duration_s": 992,
+   "relevance": 0.544,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.176,
+    "dense": 0.785,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 27,
+  "subject": "Biology",
+  "topic": "Speciation",
+  "same": false,
+  "with_persona": {
+   "title": "A4.1 Evolution and Speciation [IB Biology SL/HL]",
+   "url": "https://www.youtube.com/watch?v=lxVWFERge-I",
+   "channel": "Sirius Revision",
+   "duration_s": 623,
+   "relevance": 0.221,
+   "low_confidence": true,
+   "score": -1.2626,
+   "subscores": {
+    "reranker_logit": -1.263,
+    "dense": 0.714,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Formation of New Species by Speciation | Evolution | Biology | FuseSchool",
+   "url": "https://www.youtube.com/watch?v=HPQF9BQnw2A",
+   "duration_s": 208,
+   "relevance": 0.293,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -0.88,
+    "dense": 0.758,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 28,
+  "subject": "Biology",
+  "topic": "Speciation",
+  "same": true,
+  "with_persona": {
+   "title": "Speciation (with example) | Heredity & Evolution | Biology | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=SsKQCHmCIMI",
+   "channel": "Khan Academy India - English",
+   "duration_s": 846,
+   "relevance": 0.066,
+   "low_confidence": true,
+   "score": -2.6532,
+   "subscores": {
+    "reranker_logit": -2.653,
+    "dense": 0.783,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Speciation (with example) | Heredity & Evolution | Biology | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=SsKQCHmCIMI",
+   "duration_s": 846,
+   "relevance": 0.066,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -2.653,
+    "dense": 0.783,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 29,
+  "subject": "Biology",
+  "topic": "Human Digestive System",
+  "same": true,
+  "with_persona": {
+   "title": "Human Digestive System| Middle School Science | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=2uL4b1yMhm8",
+   "channel": "Khan Academy India - English",
+   "duration_s": 492,
+   "relevance": 0.822,
+   "low_confidence": false,
+   "score": 1.5303,
+   "subscores": {
+    "reranker_logit": 1.53,
+    "dense": 0.785,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Human Digestive System| Middle School Science | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=2uL4b1yMhm8",
+   "duration_s": 492,
+   "relevance": 0.822,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 1.53,
+    "dense": 0.785,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 30,
+  "subject": "Biology",
+  "topic": "Human Digestive System",
+  "same": false,
+  "with_persona": {
+   "title": "Human Digestive System| Middle School Science | Khan Academy",
+   "url": "https://www.youtube.com/watch?v=2uL4b1yMhm8",
+   "channel": "Khan Academy India - English",
+   "duration_s": 492,
+   "relevance": 0.292,
+   "low_confidence": true,
+   "score": -0.8869,
+   "subscores": {
+    "reranker_logit": -0.887,
+    "dense": 0.803,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Small intestine and food absorption | Physiology | Biology | FuseSchool",
+   "url": "https://www.youtube.com/watch?v=cEh2Qip0-E4",
+   "duration_s": 209,
+   "relevance": 0.359,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -0.581,
+    "dense": 0.781,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 31,
+  "subject": "Biology",
+  "topic": "Blood Glucose Homeostasis",
+  "same": true,
+  "with_persona": {
+   "title": "Principle of Homeostasis | Animal Physiology and Behavior (Theory) | ZOO502T_Topic005",
+   "url": "https://www.youtube.com/watch?v=4c2c85xNXLI",
+   "channel": "Virtual University of Pakistan",
+   "duration_s": 485,
+   "relevance": 0.918,
+   "low_confidence": false,
+   "score": 2.4197,
+   "subscores": {
+    "reranker_logit": 2.42,
+    "dense": 0.758,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Principle of Homeostasis | Animal Physiology and Behavior (Theory) | ZOO502T_Topic005",
+   "url": "https://www.youtube.com/watch?v=4c2c85xNXLI",
+   "duration_s": 485,
+   "relevance": 0.918,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 2.42,
+    "dense": 0.758,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 32,
+  "subject": "Biology",
+  "topic": "Blood Glucose Homeostasis",
+  "same": true,
+  "with_persona": {
+   "title": "Human homeostasis: part 1 - Negative feedback, Glucose regulation Thermoregulation",
+   "url": "https://www.youtube.com/watch?v=nDj1Zz6fG9U",
+   "channel": "Derek Keats",
+   "duration_s": 1033,
+   "relevance": 0.92,
+   "low_confidence": false,
+   "score": 2.4362,
+   "subscores": {
+    "reranker_logit": 2.436,
+    "dense": 0.793,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Human homeostasis: part 1 - Negative feedback, Glucose regulation Thermoregulation",
+   "url": "https://www.youtube.com/watch?v=nDj1Zz6fG9U",
+   "duration_s": 1033,
+   "relevance": 0.92,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 2.436,
+    "dense": 0.793,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 41,
+  "subject": "Mathematics",
+  "topic": "Multi-scenario Applications of Triangle Centers",
+  "same": true,
+  "with_persona": {
+   "title": "Engineering Understanding the Pythagoras Theorem part 2",
+   "url": "https://www.youtube.com/watch?v=rya27ePx1gw",
+   "channel": "Language, literacy, numeracy & cultural capability",
+   "duration_s": 468,
+   "relevance": 0.002,
+   "low_confidence": true,
+   "score": -6.468,
+   "subscores": {
+    "reranker_logit": -6.468,
+    "dense": 0.643,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Engineering Understanding the Pythagoras Theorem part 2",
+   "url": "https://www.youtube.com/watch?v=rya27ePx1gw",
+   "duration_s": 468,
+   "relevance": 0.002,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -6.468,
+    "dense": 0.643,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 42,
+  "subject": "Mathematics",
+  "topic": "Multi-scenario Applications of Triangle Centers",
+  "same": true,
+  "with_persona": {
+   "title": "Engineering Understanding the Pythagoras Theorem part 2",
+   "url": "https://www.youtube.com/watch?v=rya27ePx1gw",
+   "channel": "Language, literacy, numeracy & cultural capability",
+   "duration_s": 468,
+   "relevance": 0.002,
+   "low_confidence": true,
+   "score": -6.468,
+   "subscores": {
+    "reranker_logit": -6.468,
+    "dense": 0.643,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Engineering Understanding the Pythagoras Theorem part 2",
+   "url": "https://www.youtube.com/watch?v=rya27ePx1gw",
+   "duration_s": 468,
+   "relevance": 0.002,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -6.468,
+    "dense": 0.643,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 43,
+  "subject": "Mathematics",
+  "topic": "Conceptual Understanding of Quadratic Properties in Daily Life",
+  "same": false,
+  "with_persona": {
+   "title": "110-22a Quadratic applications",
+   "url": "https://www.youtube.com/watch?v=OC8EobJHRbI",
+   "channel": "GVSUmath",
+   "duration_s": 967,
+   "relevance": 0.044,
+   "low_confidence": true,
+   "score": -3.0685,
+   "subscores": {
+    "reranker_logit": -3.068,
+    "dense": 0.74,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "5 - Applications and Extra Stuff - Quadratic Equations",
+   "url": "https://www.youtube.com/watch?v=BjbyqgUEbAE",
+   "duration_s": 155,
+   "relevance": 0.057,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -2.798,
+    "dense": 0.696,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 44,
+  "subject": "Mathematics",
+  "topic": "Multi-domain Optimization using Quadratic Vertices",
+  "same": true,
+  "with_persona": {
+   "title": "110-22a Quadratic applications",
+   "url": "https://www.youtube.com/watch?v=OC8EobJHRbI",
+   "channel": "GVSUmath",
+   "duration_s": 967,
+   "relevance": 0.137,
+   "low_confidence": true,
+   "score": -1.8401,
+   "subscores": {
+    "reranker_logit": -1.84,
+    "dense": 0.694,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "110-22a Quadratic applications",
+   "url": "https://www.youtube.com/watch?v=OC8EobJHRbI",
+   "duration_s": 967,
+   "relevance": 0.137,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -1.84,
+    "dense": 0.694,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 45,
+  "subject": "Mathematics",
+  "topic": "Unit Circle",
+  "same": true,
+  "with_persona": {
+   "title": "Trigonometry Lecture 6 - Graphing the Sine and Cosine Functions",
+   "url": "https://www.youtube.com/watch?v=c9BgSNhPxq0",
+   "channel": "MathTV",
+   "duration_s": 834,
+   "relevance": 0.96,
+   "low_confidence": false,
+   "score": 3.1871,
+   "subscores": {
+    "reranker_logit": 3.187,
+    "dense": 0.834,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Trigonometry Lecture 6 - Graphing the Sine and Cosine Functions",
+   "url": "https://www.youtube.com/watch?v=c9BgSNhPxq0",
+   "duration_s": 834,
+   "relevance": 0.96,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 3.187,
+    "dense": 0.834,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 46,
+  "subject": "Mathematics",
+  "topic": "Unit Circle",
+  "same": true,
+  "with_persona": {
+   "title": "Trigonometry Lecture 6 - Graphing the Sine and Cosine Functions",
+   "url": "https://www.youtube.com/watch?v=c9BgSNhPxq0",
+   "channel": "MathTV",
+   "duration_s": 834,
+   "relevance": 0.927,
+   "low_confidence": false,
+   "score": 2.545,
+   "subscores": {
+    "reranker_logit": 2.545,
+    "dense": 0.801,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Trigonometry Lecture 6 - Graphing the Sine and Cosine Functions",
+   "url": "https://www.youtube.com/watch?v=c9BgSNhPxq0",
+   "duration_s": 834,
+   "relevance": 0.927,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 2.545,
+    "dense": 0.801,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 47,
+  "subject": "Mathematics",
+  "topic": "Taylor Series",
+  "same": true,
+  "with_persona": {
+   "title": "The Taylor Series Approximation",
+   "url": "https://www.youtube.com/watch?v=l6uFFEZE3Ys",
+   "channel": "drjohnleewilliamsiii",
+   "duration_s": 999,
+   "relevance": 0.959,
+   "low_confidence": false,
+   "score": 3.1502,
+   "subscores": {
+    "reranker_logit": 3.15,
+    "dense": 0.835,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "The Taylor Series Approximation",
+   "url": "https://www.youtube.com/watch?v=l6uFFEZE3Ys",
+   "duration_s": 999,
+   "relevance": 0.959,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 3.15,
+    "dense": 0.835,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 48,
+  "subject": "Mathematics",
+  "topic": "Taylor Series",
+  "same": true,
+  "with_persona": {
+   "title": "Approximating Exponentials using Taylor Polynomials",
+   "url": "https://www.youtube.com/watch?v=ZK3R5392Xwk",
+   "channel": "Andrew Misseldine",
+   "duration_s": 836,
+   "relevance": 0.903,
+   "low_confidence": false,
+   "score": 2.2315,
+   "subscores": {
+    "reranker_logit": 2.231,
+    "dense": 0.771,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Approximating Exponentials using Taylor Polynomials",
+   "url": "https://www.youtube.com/watch?v=ZK3R5392Xwk",
+   "duration_s": 836,
+   "relevance": 0.903,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 2.231,
+    "dense": 0.771,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 57,
+  "subject": "Computer Science",
+  "topic": "Various Methods to Make a Computer Think and Act",
+  "same": true,
+  "with_persona": {
+   "title": "Artificial Intelligence is Changing EVERYTHING You Know | AI History",
+   "url": "https://www.youtube.com/watch?v=QtO8tLeKg9U",
+   "channel": "UNEARTHIUM",
+   "duration_s": 1026,
+   "relevance": 0.679,
+   "low_confidence": false,
+   "score": 0.7513,
+   "subscores": {
+    "reranker_logit": 0.751,
+    "dense": 0.699,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Artificial Intelligence is Changing EVERYTHING You Know | AI History",
+   "url": "https://www.youtube.com/watch?v=QtO8tLeKg9U",
+   "duration_s": 1026,
+   "relevance": 0.679,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.751,
+    "dense": 0.699,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 58,
+  "subject": "Computer Science",
+  "topic": "Various Methods to Make a Computer Think and Act",
+  "same": true,
+  "with_persona": {
+   "title": "Artificial Intelligence is Changing EVERYTHING You Know | AI History",
+   "url": "https://www.youtube.com/watch?v=QtO8tLeKg9U",
+   "channel": "UNEARTHIUM",
+   "duration_s": 1026,
+   "relevance": 0.679,
+   "low_confidence": false,
+   "score": 0.7513,
+   "subscores": {
+    "reranker_logit": 0.751,
+    "dense": 0.699,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Artificial Intelligence is Changing EVERYTHING You Know | AI History",
+   "url": "https://www.youtube.com/watch?v=QtO8tLeKg9U",
+   "duration_s": 1026,
+   "relevance": 0.679,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 0.751,
+    "dense": 0.699,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 59,
+  "subject": "Computer Science",
+  "topic": "Differences in the processes and focuses on using regression for explanation and prediction",
+  "same": true,
+  "with_persona": {
+   "title": "Regression 6: Model Evaluation",
+   "url": "https://www.youtube.com/watch?v=nzsroiQ4M-g",
+   "channel": "Introduction to Data Science",
+   "duration_s": 330,
+   "relevance": 0.157,
+   "low_confidence": true,
+   "score": -1.9929,
+   "subscores": {
+    "reranker_logit": -1.68,
+    "dense": 0.709,
+    "duration": 0.844
+   }
+  },
+  "no_persona": {
+   "title": "Regression 6: Model Evaluation",
+   "url": "https://www.youtube.com/watch?v=nzsroiQ4M-g",
+   "duration_s": 330,
+   "relevance": 0.157,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -1.68,
+    "dense": 0.709,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 60,
+  "subject": "Computer Science",
+  "topic": "Differences in the processes and focuses on using regression for explanation and prediction",
+  "same": true,
+  "with_persona": {
+   "title": "Regression 1: Introduction to Regression",
+   "url": "https://www.youtube.com/watch?v=tDbddsgG48A",
+   "channel": "Introduction to Data Science",
+   "duration_s": 331,
+   "relevance": 0.035,
+   "low_confidence": true,
+   "score": -3.6227,
+   "subscores": {
+    "reranker_logit": -3.312,
+    "dense": 0.76,
+    "duration": 0.845
+   }
+  },
+  "no_persona": {
+   "title": "Regression 1: Introduction to Regression",
+   "url": "https://www.youtube.com/watch?v=tDbddsgG48A",
+   "duration_s": 331,
+   "relevance": 0.035,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -3.312,
+    "dense": 0.76,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 61,
+  "subject": "Computer Science",
+  "topic": "From learning with examples to learning internal representations",
+  "same": true,
+  "with_persona": {
+   "title": "Machine Learning, Deep Learning, and Neural Networks-The Basics of Artificial Intelligence Explained",
+   "url": "https://www.youtube.com/watch?v=AykT4MntyDg",
+   "channel": "The ScienceVerse",
+   "duration_s": 858,
+   "relevance": 0.399,
+   "low_confidence": true,
+   "score": -0.4095,
+   "subscores": {
+    "reranker_logit": -0.409,
+    "dense": 0.726,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Machine Learning, Deep Learning, and Neural Networks-The Basics of Artificial Intelligence Explained",
+   "url": "https://www.youtube.com/watch?v=AykT4MntyDg",
+   "duration_s": 858,
+   "relevance": 0.399,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -0.409,
+    "dense": 0.726,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 62,
+  "subject": "Computer Science",
+  "topic": "From learning with examples to learning internal representations",
+  "same": true,
+  "with_persona": {
+   "title": "Machine Learning, Deep Learning, and Neural Networks-The Basics of Artificial Intelligence Explained",
+   "url": "https://www.youtube.com/watch?v=AykT4MntyDg",
+   "channel": "The ScienceVerse",
+   "duration_s": 858,
+   "relevance": 0.399,
+   "low_confidence": true,
+   "score": -0.4095,
+   "subscores": {
+    "reranker_logit": -0.409,
+    "dense": 0.726,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "Machine Learning, Deep Learning, and Neural Networks-The Basics of Artificial Intelligence Explained",
+   "url": "https://www.youtube.com/watch?v=AykT4MntyDg",
+   "duration_s": 858,
+   "relevance": 0.399,
+   "low_confidence": true,
+   "sub": {
+    "reranker_logit": -0.409,
+    "dense": 0.726,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 63,
+  "subject": "Computer Science",
+  "topic": "RAG vs. Fine-Tuning",
+  "same": true,
+  "with_persona": {
+   "title": "RAG Optimization: A Practical Overview for Improving Retrieval Augmented Generation",
+   "url": "https://www.youtube.com/watch?v=rqU2pPGK6jM",
+   "channel": "Snorkel AI",
+   "duration_s": 1301,
+   "relevance": 0.974,
+   "low_confidence": false,
+   "score": 3.639,
+   "subscores": {
+    "reranker_logit": 3.639,
+    "dense": 0.844,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "RAG Optimization: A Practical Overview for Improving Retrieval Augmented Generation",
+   "url": "https://www.youtube.com/watch?v=rqU2pPGK6jM",
+   "duration_s": 1301,
+   "relevance": 0.974,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 3.639,
+    "dense": 0.844,
+    "duration": 0.5
+   }
+  }
+ },
+ {
+  "id": 64,
+  "subject": "Computer Science",
+  "topic": "RAG vs. Fine-Tuning",
+  "same": true,
+  "with_persona": {
+   "title": "RAG Optimization: A Practical Overview for Improving Retrieval Augmented Generation",
+   "url": "https://www.youtube.com/watch?v=rqU2pPGK6jM",
+   "channel": "Snorkel AI",
+   "duration_s": 1301,
+   "relevance": 0.959,
+   "low_confidence": false,
+   "score": 3.1448,
+   "subscores": {
+    "reranker_logit": 3.145,
+    "dense": 0.847,
+    "duration": 1.0
+   }
+  },
+  "no_persona": {
+   "title": "RAG Optimization: A Practical Overview for Improving Retrieval Augmented Generation",
+   "url": "https://www.youtube.com/watch?v=rqU2pPGK6jM",
+   "duration_s": 1301,
+   "relevance": 0.959,
+   "low_confidence": false,
+   "sub": {
+    "reranker_logit": 3.145,
+    "dense": 0.847,
+    "duration": 0.5
+   }
+  }
+ }
+]
